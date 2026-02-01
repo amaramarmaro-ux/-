@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محاكاة تسجيل دخول Konami</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .login-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 350px;
+            text-align: center;
+        }
+        .header-logo {
+            color: #cc0000;
+            font-weight: bold;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .captcha-section {
+            margin-top: 20px;
+            text-align: right;
+        }
+        .captcha-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .captcha-item {
+            border: 1px solid #ddd;
+            padding: 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .captcha-item:hover {
+            border-color: #cc0000;
+        }
+        .btn-login {
+            background-color: #cc0000;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-card">
+    <div class="header-logo">KONAMI</div>
+    <h3>KONAMI ID</h3>
+    
+    <input type="text" placeholder="البريد الإلكتروني / KONAMI ID">
+    <input type="password" placeholder="كلمة المرور">
+
+    <div class="captcha-section">
+        <p>يرجى اختيار جميع المربعات التي تحتوي على الشخصية المطلوبة:</p>
+        <div class="captcha-grid">
+            <div class="captcha-item"><img src="https://via.placeholder.com/80?text=1" width="100%"></div>
+            <div class="captcha-item"><img src="https://via.placeholder.com/80?text=2" width="100%"></div>
+            <div class="captcha-item"><img src="https://via.placeholder.com/80?text=3" width="100%"></div>
+            <div class="captcha-item"><img src="https://via.placeholder.com/80?text=4" width="100%"></div>
+            <div class="captcha-item"><img src="https://via.placeholder.com/80?text=5" width="100%"></div>
+        </div>
+    </div>
+
+    <button class="btn-login">تسجيل الدخول</button>
+</div>
+
+</body>
+</html>
